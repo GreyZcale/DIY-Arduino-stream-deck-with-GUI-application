@@ -1,3 +1,7 @@
+<img width="1907" height="1027" alt="Screenshot 2026-12-18 153642" src="https://github.com/user-attachments/assets/0f3424ec-3fea-484a-9e02-0cb8e5f5e70c" />
+<img width="1917" height="1036" alt="Screenshot 2026-12-18 153733" src="https://github.com/user-attachments/assets/33ce150e-f485-4e11-94c8-1c456f92277e" />
+<img width="1907" height="996" alt="Screenshot 2026-12-18 153710" src="https://github.com/user-attachments/assets/1a9e550b-9768-48dd-8707-ad84fea73d62" />
+<img width="2880" height="2160" alt="IMG_8039" src="https://github.com/user-attachments/assets/c3e6f080-146a-4c22-bfc4-8df6c2d2ef2c" />
 Arduino Stream Deck Studio
 
 A customizable Windows desktop GUI and background controller for an Arduino Nano–based Stream Deck with physical buttons and rotary potentiometers.
